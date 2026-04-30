@@ -1,4 +1,5 @@
 Privacy Policy
+
 This privacy policy applies to the DreamLoop Clicker app (hereby referred to as "Application") for mobile devices that was created by HaDoCK (hereby referred to as "Service Provider") as a Free service. This service is intended for use "AS IS".
 
 
@@ -75,6 +76,7 @@ If you have any questions regarding privacy while using the Application, or have
 
 
 Terms & Conditions
+
 These terms and conditions apply to the DreamLoop Clicker app (hereby referred to as "Application") for mobile devices that was created by HaDoCK (hereby referred to as "Service Provider") as a Free service.
 
 
